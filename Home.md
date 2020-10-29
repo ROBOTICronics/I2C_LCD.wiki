@@ -1,2 +1,3 @@
 Welcome to the I2C_LCD wiki!
-[LCD Characters Creator](https://drive.google.com/file/d/1wUVk-1JuK5kTwlJE-N6ROcEloeoGkavp/view?usp=sharing)
+<br />
+[LCD Characters Creator](https://www.3agv2004.info/lessons/LCDcharactersCreator)
